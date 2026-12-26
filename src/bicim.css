@@ -1,0 +1,44 @@
+/* Karşılama şeridi */
+.karsilama {
+  border-radius: 24px;
+  padding: 30px 34px;
+  color: #ffffff;
+  background-image:
+    radial-gradient(circle at 92% 10%, alpha(#ffb25e, 0.9), alpha(#ffb25e, 0) 45%),
+    radial-gradient(circle at 70% 120%, alpha(#ff5f8d, 0.7), alpha(#ff5f8d, 0) 55%),
+    linear-gradient(120deg, #4326b8, #7a5cf5);
+}
+.karsilama-baslik { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; }
+.karsilama-alt { font-size: 15px; }
+.karsilama-simge { -gtk-icon-shadow: 0 8px 18px alpha(#1d0d66, 0.45); }
+
+/* Güncelleme şeridi */
+.serit {
+  border-radius: 16px;
+  padding: 12px 14px 12px 18px;
+  background-color: alpha(#ff8a3d, 0.16);
+}
+
+/* Kartlar */
+.kart { border-radius: 20px; transition: box-shadow 180ms ease, margin 180ms ease; }
+.kart:hover { box-shadow: 0 10px 28px alpha(black, 0.16), 0 0 0 1px alpha(@accent_bg_color, 0.35); }
+.kart-ust { padding: 0; border-radius: 20px 20px 0 0; font-weight: normal; }
+.kart-ust:hover, .kart-ust:active { background: none; }
+.kart-kapak { min-height: 128px; }
+.kart-simge { -gtk-icon-shadow: 0 6px 12px alpha(black, 0.25); transition: -gtk-icon-transform 200ms ease; }
+.kart:hover .kart-simge { -gtk-icon-transform: scale(1.06); }
+.kart-ozet { color: alpha(currentColor, 0.75); }
+
+/* Eylem düğmesi ve içindeki ilerleme */
+.eylem { padding: 6px 20px; min-height: 22px; }
+.guncelle { background-image: linear-gradient(120deg, #c2410c, #b4234a); color: #ffffff; }
+.eylem-cubuk { min-width: 104px; }
+.eylem-cubuk > trough { min-height: 34px; border-radius: 17px; }
+.eylem-cubuk > trough > progress { min-height: 34px; border-radius: 17px; background-color: alpha(@accent_bg_color, 0.45); }
+.eylem-yazi { padding: 0 16px; font-weight: 700; }
+
+/* Ayrıntı sayfası */
+.ayrinti-ust { border-radius: 24px; padding: 28px; }
+.bolum { border-radius: 16px; padding: 18px; }
+.ekran { border-radius: 14px; }
+.aciklama { font-size: 15px; }

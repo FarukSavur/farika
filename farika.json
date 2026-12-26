@@ -1,0 +1,22 @@
+{
+  "kimlik": "farika",
+  "ad": "Farika",
+  "surum": "0.1.0",
+  "program": "farika",
+  "uygulama_kimligi": "io.farika.Farika",
+  "renk": ["#7a5cf5", "#4326b8"],
+  "deb": true,
+  "ozet": {
+    "tr": "Uygulamaları tek tıkla kurar ve güncel tutar.",
+    "en": "Installs apps in one click and keeps them up to date."
+  },
+  "aciklama": {
+    "tr": "FarukSavur'un açık kaynak Linux uygulamalarını tek yerden kur, güncelle ve kaldır.",
+    "en": "Install, update and remove FarukSavur's open source Linux apps from one place."
+  },
+  "ozellikler": { "tr": [], "en": [] },
+  "yenilikler": {
+    "tr": ["İlk sürüm."],
+    "en": ["First release."]
+  }
+}

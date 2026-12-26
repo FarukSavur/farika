@@ -1,0 +1,13 @@
+name: Yayın
+
+on:
+  push:
+    tags: ["v*"]
+
+jobs:
+  paket:
+    permissions:
+      contents: write
+    uses: ./.github/workflows/paket.yml
+    secrets:
+      FARIKA_ANAHTAR: ${{ secrets.FARIKA_ANAHTAR }}

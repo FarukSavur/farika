@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Farika
+GenericName=App Installer
+GenericName[tr]=Uygulama Kurucu
+Comment=Install and update FarukSavur's open source apps
+Comment[tr]=FarukSavur'un açık kaynak uygulamalarını kur ve güncelle
+Exec="@PROGRAM@"
+Icon=io.farika.Farika
+Categories=System;PackageManager;
+Keywords=app;install;update;store;
+Keywords[tr]=uygulama;kur;güncelle;mağaza;
+StartupWMClass=io.farika.Farika
+X-Farika-Version=@SURUM@

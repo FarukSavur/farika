@@ -1,0 +1,63 @@
+# Farika'daki bütün uygulamaların ortak yayın işi. Uygulama depoları bunu çağırır.
+name: Paket
+
+on:
+  workflow_call:
+    secrets:
+      FARIKA_ANAHTAR:
+        required: true
+
+jobs:
+  paket:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    env:
+      ETIKET: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: uygulama
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: FarukSavur/farika
+          path: farika
+          persist-credentials: false
+
+      - name: Etiket sürümle aynı mı?
+        working-directory: uygulama
+        run: |
+          surum="$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -n 1)"
+          [ "$ETIKET" = "v$surum" ] || { echo "Etiket $ETIKET, sürüm $surum"; exit 1; }
+
+      - name: Araçlar
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libgtk-4-dev libadwaita-1-dev ffmpeg xvfb dbus
+          rustup toolchain install stable --profile minimal
+
+      - name: Sına ve derle
+        working-directory: uygulama
+        run: |
+          xvfb-run -a dbus-run-session cargo +stable test --release --locked
+          cargo +stable build --release --locked
+
+      - name: Paketle ve imzala
+        env:
+          ANAHTAR: ${{ secrets.FARIKA_ANAHTAR }}
+        run: |
+          umask 077
+          printf '%s\n' "$ANAHTAR" > "$RUNNER_TEMP/anahtar.pem"
+          umask 022
+          python3 farika/araclar/paketle.py uygulama cikti/dosyalar "$RUNNER_TEMP/anahtar.pem"
+          rm -f "$RUNNER_TEMP/anahtar.pem"
+
+      - name: Yayımla
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release create "$ETIKET" cikti/dosyalar/* \
+            --verify-tag --title "$ETIKET" --notes-file cikti/notlar.md
