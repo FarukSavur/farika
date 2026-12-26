@@ -71,7 +71,9 @@ Apps you installed with Farika are kept.
 2. Push a tag with the same version:
 
    ```bash
-   git tag v0.2.0 && git push origin main v0.2.0
+   git push origin main
+   git tag v0.2.0
+   git push origin v0.2.0
    ```
 
 GitHub Actions then tests, builds, signs and publishes the package. Farika shows the update

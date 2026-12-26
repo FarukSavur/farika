@@ -70,7 +70,9 @@ Farika ile kurduğun uygulamalar kalır.
 2. Aynı sürümle etiket gönder:
 
    ```bash
-   git tag v0.2.0 && git push origin main v0.2.0
+   git push origin main
+   git tag v0.2.0
+   git push origin v0.2.0
    ```
 
 GitHub Actions paketi sınar, derler, imzalar ve yayımlar. Yayın çıkar çıkmaz Farika güncellemeyi gösterir.
