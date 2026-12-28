@@ -23,6 +23,7 @@ English | [Türkçe](README.tr.md)
 | [**Heybe**](https://github.com/FarukSavur/heybe) | Downloads video and audio from YouTube, Instagram, TikTok and hundreds of other sites |
 | [**Pano**](https://github.com/FarukSavur/panoclip) | Keeps the text, links and images you copy |
 | [**Tebeşir**](https://github.com/FarukSavur/tebesir) | Draws on your screen, on top of any window |
+| [**Tellal**](https://github.com/FarukSavur/tellal) | Turns a song and its lyrics into a 3D lyric video |
 
 ## Install
 

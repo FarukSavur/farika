@@ -23,6 +23,7 @@ Uçbirim yok, derleme yok. Rust, GTK4 ve libadwaita ile yazıldı.
 | [**Heybe**](https://github.com/FarukSavur/heybe) | YouTube, Instagram, TikTok ve yüzlerce siteden video ve ses indirir |
 | [**Pano**](https://github.com/FarukSavur/panoclip) | Kopyaladığın metin, bağlantı ve görüntüleri saklar |
 | [**Tebeşir**](https://github.com/FarukSavur/tebesir) | Ekranda, her pencerenin üstüne çizer |
+| [**Tellal**](https://github.com/FarukSavur/tellal) | Şarkıdan ve sözlerinden 3B sözlü video yapar |
 
 ## Kurulum
 
