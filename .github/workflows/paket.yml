@@ -35,7 +35,7 @@ jobs:
       - name: Araçlar
         run: |
           sudo apt-get update
-          sudo apt-get install -y libgtk-4-dev libadwaita-1-dev ffmpeg xvfb dbus
+          sudo apt-get install -y libgtk-4-dev libadwaita-1-dev ffmpeg xvfb dbus mesa-vulkan-drivers
           rustup toolchain install stable --profile minimal
 
       - name: Sına ve derle
