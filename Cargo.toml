@@ -1,6 +1,6 @@
 [package]
 name = "farika"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "FarukSavur'un açık kaynak Linux uygulamaları için kurucu ve güncelleyici"
 license = "MIT"

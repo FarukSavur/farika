@@ -55,8 +55,8 @@ Windows ve macOS, aarch64 (ilk sürüm), başkalarının uygulamaları, hesap, t
 
 Rust, GTK 4.14, libadwaita 1.5. Renkli karşılama şeridi, güncelleme şeridi, uygulama
 kartları (renk uygulamanın simgesinden), ayrıntı sayfası (ekran görüntüsü, yenilikler,
-özellikler, bağlantılar), arama, açık ve koyu tema, dar pencerede tek sütun. Simge: renkli
-karelerden bir mühür, tek kare farklı. Dil sistemden gelir, ayarlardan seçilir.
+özellikler, bağlantılar), arama, açık ve koyu tema, dar pencerede tek sütun. Simge: mor mum
+mühür üstünde, kolları esinti gibi kıvrılan F harfi. Dil sistemden gelir, ayarlardan seçilir.
 
 ## Hata durumları
 
