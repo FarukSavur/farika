@@ -21,6 +21,7 @@ English | [Türkçe](README.tr.md)
 | | |
 |---|---|
 | [**Heybe**](https://github.com/FarukSavur/heybe) | Downloads video and audio from YouTube, Instagram, TikTok and hundreds of other sites |
+| [**Körük**](https://github.com/FarukSavur/koruk) | Controls the keyboard light, fans and performance of MSI GL76 laptops |
 | [**Pano**](https://github.com/FarukSavur/panoclip) | Keeps the text, links and images you copy |
 | [**Tebeşir**](https://github.com/FarukSavur/tebesir) | Draws on your screen, on top of any window |
 | [**Tellal**](https://github.com/FarukSavur/tellal) | Turns a song and its lyrics into a 3D lyric video |
